@@ -1,7 +1,7 @@
-# Cuaderno de El Camino
+# El jardí de la finca
 
-App web para organizar el trabajo del jardín (tareas, riego, tratamientos, plagas, horas) y el entreno de escalada.
+App web per organitzar la feina del jardí (tasques del dia, reg, tractaments, plagues, hores) i l'entrenament d'escalada.
 
-**Instalar en el iPhone:** abre la dirección de la app en Safari → Compartir → Añadir a pantalla de inicio. Ábrela siempre desde el icono.
+**Instal·lar-la a l'iPhone:** obre l'adreça de l'app amb Safari → Compartir → Afegeix a la pantalla d'inici. Obre-la sempre des de la icona.
 
-Los datos se guardan solo en el teléfono. Usa «Guardar copia» (pestaña Equipo) de vez en cuando.
+Tot el contingut va xifrat amb contrasenya. Les dades només es desen al telèfon: fes servir «Desa una còpia» (pestanya Equip) de tant en tant.

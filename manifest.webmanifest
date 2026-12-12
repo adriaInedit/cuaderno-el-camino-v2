@@ -1,7 +1,7 @@
 {
-  "name": "Cuaderno de El Camino",
-  "short_name": "El Camino",
-  "lang": "es",
+  "name": "El jardí de la finca",
+  "short_name": "El jardí",
+  "lang": "ca",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
